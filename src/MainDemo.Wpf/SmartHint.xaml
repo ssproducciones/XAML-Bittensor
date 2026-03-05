@@ -588,10 +588,7 @@
               <Setter Property="AcceptsReturn" Value="False" />
               <Setter Property="FontSize" Value="{Binding SelectedFontSize, Converter={StaticResource FontSizeConverter}}" />
               <Setter Property="Height" Value="{Binding SelectedCustomHeight}" />
-
-              <!-- TODO: This is needed in order to avoid the RichTextBox only showing a single character per line?!?! There must be a bug somewhere! Min/MinWidth both "work". Also happens with default style!! -->
-              <!-- Also note that it does not work correctly, it now simply allows characters up to the width defined below before wrapping to the next line. -->
-              <Setter Property="MinWidth" Value="180" />
+              <Setter Property="MinWidth" Value="120" />
               <Setter Property="Padding">
                 <Setter.Value>
                   <MultiBinding Converter="{StaticResource CustomPaddingConverter}">
@@ -653,9 +650,8 @@
               <Setter Property="FontSize" Value="{Binding SelectedFontSize, Converter={StaticResource FontSizeConverter}}" />
               <Setter Property="Height" Value="{Binding SelectedCustomHeight}" />
 
-              <!-- TODO: This is needed in order to avoid the RichTextBox only showing a single character per line?!?! There must be a bug somewhere! Min/MinWidth both "work". Also happens with default style!! -->
-              <!-- Also note that it does not work correctly, it now simply allows characters up to the width defined below before wrapping to the next line. -->
-              <Setter Property="MinWidth" Value="180" />
+              <!-- MinWidth no longer needed - fixed in MaterialDesignTheme.RichTextBox.xaml -->
+              <Setter Property="MinWidth" Value="120" />
               <Setter Property="Padding">
                 <Setter.Value>
                   <MultiBinding Converter="{StaticResource CustomPaddingConverter}">
@@ -717,9 +713,8 @@
               <Setter Property="FontSize" Value="{Binding SelectedFontSize, Converter={StaticResource FontSizeConverter}}" />
               <Setter Property="Height" Value="{Binding SelectedCustomHeight}" />
 
-              <!-- TODO: This is needed in order to avoid the RichTextBox only showing a single character per line?!?! There must be a bug somewhere! Min/MinWidth both "work". Also happens with default style!! -->
-              <!-- Also note that it does not work correctly, it now simply allows characters up to the width defined below before wrapping to the next line. -->
-              <Setter Property="MinWidth" Value="180" />
+              <!-- MinWidth no longer needed - fixed in MaterialDesignTheme.RichTextBox.xaml -->
+              <Setter Property="MinWidth" Value="120" />
               <Setter Property="Padding">
                 <Setter.Value>
                   <MultiBinding Converter="{StaticResource CustomPaddingConverter}">

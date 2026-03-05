@@ -31,7 +31,7 @@
                Text="Invert the basic paper/body colours." />
 
     <smtx:XamlDisplay UniqueKey="color_zones_inverted">
-      <materialDesign:ColorZone Padding="16" Mode="Inverted">
+      <materialDesign:ColorZone Padding="16" Mode="Inverted" CornerRadius="8">
 
         <DockPanel>
           <materialDesign:PopupBox DockPanel.Dock="Right" PlacementMode="BottomAndAlignRightEdges">
@@ -57,7 +57,7 @@
                Text="Use primary light background and foreground colours." />
 
     <smtx:XamlDisplay UniqueKey="color_zones_primary_light">
-      <materialDesign:ColorZone Padding="16" Mode="PrimaryLight">
+      <materialDesign:ColorZone Padding="16" Mode="PrimaryLight" CornerRadius="8">
         <StackPanel Orientation="Horizontal">
           <ToggleButton Style="{StaticResource MaterialDesignHamburgerToggleButton}" />
 
@@ -72,7 +72,7 @@
                Text="Use primary mid colours, and nest colour zones!" />
 
     <smtx:XamlDisplay UniqueKey="color_zones_primary_mid">
-      <materialDesign:ColorZone Padding="16" Mode="PrimaryMid">
+      <materialDesign:ColorZone Padding="16" Mode="PrimaryMid" CornerRadius="8">
         <DockPanel>
           <ToggleButton VerticalAlignment="Center"
                         DockPanel.Dock="Right"
@@ -97,7 +97,7 @@
                                       Padding="8,4,8,4"
                                       Panel.ZIndex="1"
                                       materialDesign:ElevationAssist.Elevation="Dp2"
-                                      CornerRadius="2"
+                                      CornerRadius="8"
                                       Mode="Standard">
               <Grid>
                 <Grid.ColumnDefinitions>
@@ -158,7 +158,7 @@
                Text="Use secondary mid background and foreground colours." />
 
     <smtx:XamlDisplay UniqueKey="color_zones_secondary_mid">
-      <materialDesign:ColorZone Padding="16" Mode="SecondaryMid">
+      <materialDesign:ColorZone Padding="16" Mode="SecondaryMid" CornerRadius="8">
         <StackPanel Orientation="Horizontal">
           <ToggleButton Style="{StaticResource MaterialDesignHamburgerToggleButton}" />
 
