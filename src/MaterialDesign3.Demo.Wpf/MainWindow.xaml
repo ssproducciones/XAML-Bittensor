@@ -151,9 +151,10 @@
           <RowDefinition Height="auto" />
         </Grid.RowDefinitions>
         <materialDesign:ColorZone Padding="16"
-                                  materialDesign:ElevationAssist.Elevation="Dp0"
+                                  materialDesign:ElevationAssist.Elevation="Dp2"
                                   DockPanel.Dock="Top"
-                                  Mode="Standard">
+                                  Mode="Standard"
+                                  CornerRadius="0,0,16,16">
           <Grid>
             <Grid.ColumnDefinitions>
               <ColumnDefinition Width="auto" />

@@ -14,7 +14,7 @@
 
     <WrapPanel ItemWidth="516">
       <smtx:XamlDisplay Margin="0,0,16,16" UniqueKey="navrail_1">
-        <materialDesign:Card>
+        <materialDesign:Card UniformCornerRadius="8">
           <TabControl materialDesign:NavigationRailAssist.ShowSelectionBackground="True"
                       SnapsToDevicePixels="True"
                       Style="{StaticResource MaterialDesignNavigationRailTabControl}"
@@ -132,7 +132,7 @@
         </materialDesign:Card>
       </smtx:XamlDisplay>
       <smtx:XamlDisplay Margin="0,0,16,16" UniqueKey="navrail_4">
-        <materialDesign:Card>
+        <materialDesign:Card UniformCornerRadius="8">
           <TabControl HorizontalContentAlignment="Center"
                       materialDesign:ColorZoneAssist.Mode="PrimaryLight"
                       materialDesign:NavigationRailAssist.SelectionCornerRadius="50"
@@ -221,7 +221,7 @@
         </materialDesign:Card>
       </smtx:XamlDisplay>
       <smtx:XamlDisplay Margin="0,0,16,16" UniqueKey="navrail_2">
-        <materialDesign:Card>
+        <materialDesign:Card UniformCornerRadius="8">
           <TabControl Style="{StaticResource MaterialDesignNavigationRailTabControl}" TabStripPlacement="Right">
             <TabItem>
               <TabItem.Header>
@@ -328,7 +328,7 @@
         </materialDesign:Card>
       </smtx:XamlDisplay>
       <smtx:XamlDisplay Margin="0,0,16,16" UniqueKey="navrail_3">
-        <materialDesign:Card>
+        <materialDesign:Card UniformCornerRadius="8">
           <TabControl VerticalContentAlignment="Bottom"
                       materialDesign:ColorZoneAssist.Mode="PrimaryMid"
                       Style="{StaticResource MaterialDesignNavigationRailTabControl}">
@@ -442,7 +442,7 @@
     <TextBlock Style="{StaticResource PageSectionTitleTextBlock}" Text="Floating Action Button" />
 
     <smtx:XamlDisplay UniqueKey="navrail_floating_1">
-      <materialDesign:Card>
+      <materialDesign:Card UniformCornerRadius="8">
         <TabControl MinHeight="200"
                     materialDesign:ColorZoneAssist.Mode="PrimaryMid"
                     materialDesign:NavigationRailAssist.SelectionCornerRadius="50 10 10 10"
@@ -565,7 +565,7 @@
 
     <StackPanel Orientation="Horizontal">
       <smtx:XamlDisplay UniqueKey="navrail_noshadow_1">
-        <materialDesign:Card>
+        <materialDesign:Card UniformCornerRadius="8">
           <TabControl materialDesign:ColorZoneAssist.Mode="Standard"
                       materialDesign:ElevationAssist.Elevation="Dp0"
                       Style="{StaticResource MaterialDesignNavigationRailTabControl}">
@@ -622,7 +622,7 @@
       </smtx:XamlDisplay>
 
       <smtx:XamlDisplay UniqueKey="navrail_wshadow_1">
-        <materialDesign:Card>
+        <materialDesign:Card UniformCornerRadius="8">
           <TabControl materialDesign:ColorZoneAssist.Mode="Standard"
                       materialDesign:ElevationAssist.Elevation="Dp2"
                       Style="{StaticResource MaterialDesignNavigationRailTabControl}">
@@ -679,7 +679,7 @@
       </smtx:XamlDisplay>
 
       <smtx:XamlDisplay UniqueKey="navrail_wshadow_2">
-        <materialDesign:Card>
+        <materialDesign:Card UniformCornerRadius="8">
           <TabControl materialDesign:ColorZoneAssist.Mode="Standard"
                       materialDesign:ElevationAssist.Elevation="Dp4"
                       Style="{StaticResource MaterialDesignNavigationRailTabControl}">
@@ -736,7 +736,7 @@
       </smtx:XamlDisplay>
 
       <smtx:XamlDisplay UniqueKey="navrail_wshadow_3">
-        <materialDesign:Card>
+        <materialDesign:Card UniformCornerRadius="8">
           <TabControl materialDesign:ColorZoneAssist.Mode="Standard"
                       materialDesign:ElevationAssist.Elevation="Dp8"
                       Style="{StaticResource MaterialDesignNavigationRailTabControl}">

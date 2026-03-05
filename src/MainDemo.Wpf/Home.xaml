@@ -44,7 +44,11 @@
                   VerticalAlignment="Center">
         <TextBlock Style="{StaticResource MaterialDesignHeadline4TextBlock}"
                    Text="Welcome to Material Design In XAML Toolkit"
-                   TextWrapping="Wrap" />
+                   TextWrapping="Wrap">
+          <TextBlock.Effect>
+            <DropShadowEffect ShadowDepth="1" BlurRadius="4" Opacity="0.3" Color="{DynamicResource MaterialDesignShadowColor}" />
+          </TextBlock.Effect>
+        </TextBlock>
 
         <Button Command="{x:Static materialDesign:DrawerHost.OpenDrawerCommand}"
                 CommandParameter="{x:Static Dock.Left}"
@@ -70,6 +74,11 @@
           <materialDesign:Card Width="420"
                                Height="270"
                                Margin="4,2,8,16">
+            <materialDesign:Card.Style>
+              <Style TargetType="materialDesign:Card" BasedOn="{StaticResource {x:Type materialDesign:Card}}">
+                <Setter Property="materialDesign:ElevationAssist.Elevation" Value="Dp4" />
+              </Style>
+            </materialDesign:Card.Style>
             <Grid VerticalAlignment="Stretch">
               <Grid.RowDefinitions>
                 <RowDefinition Height="Auto" />
@@ -125,10 +134,10 @@
                           Click="TwitterButton_OnClick"
                           Style="{StaticResource MaterialDesignFlatButton}">
                     <StackPanel Orientation="Horizontal">
-                      <materialDesign:PackIcon Kind="Twitter" />
+                      <materialDesign:PackIcon Kind="Xamarin" />
                       <TextBlock Margin="8,0,0,0"
                                  VerticalAlignment="Center"
-                                 Text="Twitter" />
+                                 Text="X" />
                     </StackPanel>
                   </Button>
                 </Grid>
@@ -170,6 +179,11 @@
           <materialDesign:Card Width="420"
                                Height="270"
                                Margin="8,2,4,16">
+            <materialDesign:Card.Style>
+              <Style TargetType="materialDesign:Card" BasedOn="{StaticResource {x:Type materialDesign:Card}}">
+                <Setter Property="materialDesign:ElevationAssist.Elevation" Value="Dp4" />
+              </Style>
+            </materialDesign:Card.Style>
             <Grid VerticalAlignment="Stretch">
               <Grid.RowDefinitions>
                 <RowDefinition Height="Auto" />

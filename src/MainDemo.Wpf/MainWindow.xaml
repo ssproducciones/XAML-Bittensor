@@ -91,7 +91,8 @@
         <materialDesign:ColorZone Padding="16"
                                   materialDesign:ElevationAssist.Elevation="Dp4"
                                   DockPanel.Dock="Top"
-                                  Mode="PrimaryMid">
+                                  Mode="PrimaryMid"
+                                  CornerRadius="0,0,16,16">
           <DockPanel>
             <StackPanel Orientation="Horizontal">
               <ToggleButton x:Name="MenuToggleButton"
